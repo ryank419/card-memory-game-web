@@ -1,4 +1,4 @@
-# Card Memory Game
+# Card Memory Game (Web Version)
 My first web project. A simple browser-based card matching game built with JavaScript.
 
 **Card Assets:** *[Pixel Art Cards](https://opengameart.org/content/pixel-art-cards)* by Lempf (Glenn Dittmann)
